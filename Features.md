@@ -12,6 +12,11 @@ Tiggers
 
 # Timeout Logging
 
+# Rules
+
+![image](https://github.com/ghostbear/kumaslash/assets/6576096/082e713d-e85f-48b7-8dfb-74ba0204d65a)
+
+> Note: Rules can be edited through tools like Adminer as they are stored in the database 
 
 # Social
 
